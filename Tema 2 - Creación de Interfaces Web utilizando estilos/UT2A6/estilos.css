@@ -4,4 +4,57 @@
   font-weight: bold;
   font-size: 25px;
   font-style: normal;
+  background-color: #ffe8cc;
+  border: 1px solid black;
+  padding: 5px;
+  max-width: 27%;
+}
+
+.parrafo2 {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-size: 25px;
+  font-style: normal;
+  background-color: #ffe8cc;
+  border: 1px solid black;
+  padding: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 27%;
+}
+
+.parrafo3{
+  text-indent: 20px;
+  text-align: justify;
+  text-decoration: underline;
+  letter-spacing: 2px;
+  word-spacing: 4px;
+  text-transform: uppercase;
+  line-height: 1.5;
+  font-size: small;
+  vertical-align: middle;
+}
+
+.formula {
+  font-family: "Bungee Shade", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.boton{
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.boton:hover{
+  cursor: pointer;
+}
+
+.boton:active{
+  background-color: blue;
 }
