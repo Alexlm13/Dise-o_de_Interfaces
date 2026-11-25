@@ -1,0 +1,39 @@
+.contenedor{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.cabecera{
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+    background-color: skyblue;
+    color: white;
+    grid-column: 1/5;
+}
+
+.menu{
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+    background-color: lightsalmon;
+    grid-row: 2/4;
+}
+
+.contenido{
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+    background-color: lightgreen;
+    height: 150px;
+    grid-column: 2/5;
+}
+
+.pie{
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+    background-color: lightgray;
+    grid-row: 3/4;
+}
