@@ -1,0 +1,79 @@
+.cuadrado{
+    width: 150px;
+    height: 150px;
+    border: 2px dashed red ;
+    margin: 10px;
+}
+
+#uno{
+    background-color: black;
+}
+
+#dos{
+    background-image: url("imagen1.png");
+    background-color: black;
+    background-size: 200000px;
+}
+
+#tres{
+    background-image: url("imagen1.png");
+    background-color: black;
+    background-size: 100% 76px;
+    background-repeat: repeat-y;
+}
+
+#cuatro{
+    background-image: url("imagen1.png");
+    background-repeat: no-repeat;
+    background-size: 50%;
+}
+
+#cinco{
+    background-image: url("imagen1.png");
+    background-color: lightblue;
+    background-repeat: no-repeat;
+    background-size: 50%;
+    background-position: bottom;
+}
+
+#seis{
+    padding: 10px;
+    background-image: url("imagen1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-origin: content-box;
+    background-clip: content-box;
+}
+
+#siete{
+    padding: 8px;
+    background-image: url("imagen1.png");
+    background-color: lightblue;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-origin: content-box;
+}
+
+.rectangulo{
+    border: 2px dashed red;
+    height: 150px;
+    margin: 10px;
+}
+
+#ocho{
+    background-image: url("imagen1.png");
+    background-size: 113%;
+}
+
+#nueve{
+    background-image: url("images.png"), url("imagen1.png");
+    background-size: 25px, cover;
+    background-repeat: repeat-x, no-repeat;
+}
+
+.rectangulo#diez{
+    height: 400px;
+    background-image: url("imagen2.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}

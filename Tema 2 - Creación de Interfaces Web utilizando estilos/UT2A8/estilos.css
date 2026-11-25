@@ -1,0 +1,63 @@
+.contenedor{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.rectangulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightgray;
+    color: gray;
+    height: 75px;
+    width: 150px;
+}
+
+.A{
+    box-shadow: -4px -4px red;
+}
+
+.B{
+    box-shadow: -4px -4px 6px darkblue;
+}
+
+.C{
+    box-shadow: -6px -6px 0 6px green;
+}
+
+.D{
+    box-shadow: -6px -6px 5px 8px lightblue;
+}
+
+.E{
+    box-shadow: 0px 0px 2px 2px pink;
+}
+
+.F{
+    box-shadow: 0px 0px 4px 4px yellow;
+}
+
+.G{
+    box-shadow: inset -2px -2px 0 2px purple;
+}
+
+.H{
+    box-shadow: inset -4px -4px 4px  cyan ;
+}
+
+.I{
+    box-shadow: inset -6px -6px 0 6px magenta;
+}
+
+.J{
+    box-shadow: inset -4px -4px 4px 3px green ;
+}
+
+.K{
+    box-shadow: inset 0px 0px 4px darkblue;
+}
+
+.L{
+    box-shadow: inset 0px 0px 4px 4px grey;
+}
