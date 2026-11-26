@@ -1,0 +1,73 @@
+h1{
+    background: linear-gradient(to bottom, pink, purple );
+    background-clip: text;
+    color: transparent;
+}
+
+.rectangulo{
+    width: 350px;
+    height: 100px;
+    margin: 10px;
+}
+
+.uno{
+    background: linear-gradient(to right, black, blue,yellow,green,red);
+}
+
+.dos{
+    background: repeating-linear-gradient(to bottom, blue 0 10px, yellow 10px 20px,red 20px 30px);
+}
+
+.rectangulo.tres{
+    width: 190px;
+    height: 100px;
+    background: radial-gradient(ellipse, yellow, red, black);
+}
+
+.rectangulo.cuatro{
+    width: 190px;
+    height: 100px;
+    background: radial-gradient(ellipse, yellow 55%, red 65%, black 85%);
+}
+
+.rectangulo.cinco{
+    width: 190px;
+    height: 100px;
+    background: radial-gradient(circle, yellow 55%, red 65%, black 95%);
+}
+
+.rectangulo.seis{
+    width: 190px;
+    height: 100px;
+    background: radial-gradient(circle at left, yellow 55%, red 65%, black 95%);
+}
+
+.siete{
+    background: radial-gradient(circle, blue,purple 15%, red, orange, yellow);
+}
+
+.ocho{
+    background: radial-gradient(ellipse 50% 80% at center, blue,purple, red, orange, yellow);
+}
+
+.nueve{
+    background: radial-gradient(circle, blue, purple, red, orange, yellow);
+}
+
+.rectangulo.diez{
+    width: 190px;
+    height: 150px;
+    background: repeating-radial-gradient(circle, rgb(247, 122, 142) 0 10px,red 10px 20px,darkred 20px 30px);
+}
+
+.rectangulo.once{
+    width: 190px;
+    height: 150px;
+    background: conic-gradient(from 0deg at 50% 0%, mediumblue, navy);
+}
+
+.rectangulo.doce{
+    width: 190px;
+    height: 150px;
+    background-image: repeating-conic-gradient(from 0deg at 50% 50%, red 0deg, yellow 30deg, blue 60deg);
+}
