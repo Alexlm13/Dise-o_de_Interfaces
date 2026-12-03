@@ -1,0 +1,19 @@
+article{
+    width: 360px;
+    box-sizing: border-box;;
+    padding: 16px;
+    border: 2px solid blue;
+    border-radius: 16px;
+    background-color: #fff2cc;
+}
+
+h2{
+    text-transform: uppercase;
+    text-shadow: 2px 2px 3px #808080;
+}
+
+p{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

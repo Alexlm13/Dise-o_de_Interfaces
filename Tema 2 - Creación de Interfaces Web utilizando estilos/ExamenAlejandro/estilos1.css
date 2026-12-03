@@ -1,0 +1,29 @@
+table{
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid gray;
+    padding: 8px;
+}
+
+thead{
+    background-color: #800000;
+    color: white;
+}
+
+tbody tr{
+
+}
+
+tbody tr:nth-child(odd){
+    background-color: #1f4e79;
+    color: white;
+}
+
+tbody td:last-child{
+    text-align: right;
+}
+
+tbody tr:hover{
+    background-color: yellow;
+    color: black;
+}

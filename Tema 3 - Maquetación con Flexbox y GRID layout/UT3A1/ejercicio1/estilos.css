@@ -1,0 +1,28 @@
+.contenedor{
+    border: 3px dashed #333;
+}
+
+#ejemploA .contenedor{
+    display: flex;
+}
+
+#ejemploB .contenedor{
+    display: inline-flex;
+}
+
+.caja{
+    padding: 12px;
+    border: 2px solid #000;
+}
+
+.html{
+    background-color: lightgreen;
+}
+
+.css{
+    background-color: lightblue;
+}
+
+.js{
+    background-color: lightcoral;
+}

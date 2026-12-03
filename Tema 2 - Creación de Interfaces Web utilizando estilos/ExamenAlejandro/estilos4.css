@@ -1,0 +1,14 @@
+.panel{
+    width: 240px;
+    height: 100px;
+    border: 2px solid black;
+    margin-bottom: 20px;
+}
+
+#imagen{
+    background-color: #add8e6;
+    background-image: url("cirulo.png");
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 40px 40px;
+}
