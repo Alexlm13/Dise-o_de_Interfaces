@@ -1,0 +1,44 @@
+.contenedor{
+    display: flex;
+    width: 700px;
+    height: 240px;
+    flex-direction: row;
+    border: 2px solid lightgray;
+}
+
+.caja{
+    background-color: lightblue;
+    border: 1px solid grey;
+}
+
+.caja1{
+    height: 60px;
+}
+
+.caja2{
+    height: 100px;
+}
+
+.caja3{
+    height: 140px;
+}
+
+.flex-start{
+    align-items: flex-start;
+}
+
+.center{
+    align-items: center;
+}
+
+.flex-end{
+    align-items: flex-end;
+}
+
+.stretch{
+    align-items: stretch;
+}
+
+.baseline{
+    align-items: baseline;
+}

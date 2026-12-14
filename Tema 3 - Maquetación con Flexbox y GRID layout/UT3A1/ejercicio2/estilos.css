@@ -1,6 +1,22 @@
-.fila{
+.contenedor{
     display: flex;
     width: 600px;
     height: 320px;
     border: 1px solid black;
+}
+
+.row{
+    flex-direction: row;
+}
+
+.row-reverse{
+    flex-direction: row-reverse;
+}
+
+.column{
+    flex-direction: column;
+}
+
+.column-reverse{
+    flex-direction: column-reverse;
 }

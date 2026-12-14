@@ -1,0 +1,36 @@
+.contenedor{
+    display: flex;
+    width: 700px;
+    height: 150px;
+    border: 2px solid lightgray;
+}
+
+.caja{
+    width: 90px;
+    background-color: bisque;
+    height: 85px;
+}
+
+.flex-start{
+    justify-content: flex-start;
+}
+
+.flex-end{
+    justify-content: flex-end;
+}
+
+.center{
+    justify-content: center;
+}
+
+.space-between{
+    justify-content: space-between;
+}
+
+.space-around{
+    justify-content: space-around;
+}
+
+.space-evenly{
+    justify-content: space-evenly;
+}

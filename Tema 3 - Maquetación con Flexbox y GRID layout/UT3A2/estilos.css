@@ -1,43 +1,40 @@
-.contenedor{
+.contenedor {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
 }
 
-.cabecera{
+.caja {
     padding: 10px;
     text-align: center;
+}
+
+.cabecera {
     background-color: lightskyblue;
     color: white;
-    grid-column: 1/5;
+    grid-column: 1 / 5;
+    
 }
 
-.menu{
-    min-height: 150px;
-    padding: 10px;
-    text-align: center;
+.menu {
     background-color: lightsalmon;
-    grid-column: 1/2;
-    grid-row: 2/5;
+    min-height: 150px;
+    grid-column: 1 / 2;
+    justify-content: center;
+    align-items: center;
+    display: flex;
 }
 
-.contenido{
-    padding: 15px;
-    text-align: center;
+.contenido {
     background-color: lightgreen;
     min-height: 150px;
-    grid-column: 2/5;
-    grid-row: 2/5;
+    grid-column: 2 / 5;
+    justify-content: center;
+    align-items: center;
+    display: flex;
 }
 
-.pie{
-    padding: 15px;
-    text-align: center;
+.pie {
     background-color: lightgray;
-    grid-column:1/5;
-    grid-row: 5/6;
-}
-
-.caja{
-    border-radius: 5px;
+    grid-column: 1 / 5;
 }

@@ -1,0 +1,23 @@
+.contenedor{
+    display: flex;
+    width: 650px;
+    border: 2px solid lightgray;
+    gap: 10px;
+}
+
+.caja{
+    flex-basis: 150px;
+    flex-shrink: 0;
+}
+
+.nowrap{
+    flex-wrap: nowrap;
+}
+
+.wrap{
+    flex-wrap: wrap;
+}
+
+.wrap-reverse{
+    flex-wrap: wrap-reverse;
+}
