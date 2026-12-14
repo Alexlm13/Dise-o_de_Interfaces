@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 10px;
+}
+
+/* Estructura general: Grid con áreas */
+.contenedor {
+    display: grid;
+    grid-template-areas:
+        "cabecera"
+        "menu"
+        "central"
+        "pie";
+    gap: 10px;
+}
+
+.cabecera { 
+    grid-area: cabecera; 
+}
+.menu     { 
+    grid-area: menu; 
+}
+.central  { 
+    grid-area: central; 
+}
+.pie      { 
+    grid-area: pie; 
+}
+
+/* Cabecera: Flexbox */
+.cabecera {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    background-color: #dbe5f1;
+    border-radius: 6px;
+}
+
+.logo {
+    padding: 10px 12px;
+    background-color: #44698c;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.titulo {
+    flex-grow: 1;
+}
+
+.titulo h1 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.titulo p {
+    margin: 0;
+    font-size: 0.8rem;
+}
+
+/* Navegación: Flexbox */
+.menu {
+    background-color: #44698c;
+    border-radius: 6px;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    display: block;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background-color: #2f4f6e;
+}
+
+/* Zona central: cuadrícula anidada 7fr 3fr */
+.central {
+    display: grid;
+    grid-template-columns: 7fr 3fr;
+    gap: 10px;
+}
+
+.principal {
+    padding: 12px;
+    background-color: #c5e6cf;
+    border-radius: 6px;
+}
+
+.lateral {
+    padding: 12px;
+    background-color: #ecd2a8;
+    border-radius: 6px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.1rem;
+}
+
+/* Noticias: dos columnas iguales */
+.noticias {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.noticias article {
+    padding: 10px;
+    background-color: #edf6ef;
+    border: 1px solid #9fc9ac;
+    border-radius: 6px;
+}
+
+/* Pie */
+.pie {
+    padding: 16px;
+    text-align: center;
+    font-weight: bold;
+    background-color: #cad2d9;
+    border-radius: 6px;
+}
+
+/* Pantallas estrechas */
+@media (max-width: 768px) {
+    .central {
+        grid-template-columns: 1fr;
+    }
+
+    .cabecera {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

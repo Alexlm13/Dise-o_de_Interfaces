@@ -1,0 +1,70 @@
+.contenedor {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 1fr;
+    grid-template-areas: 
+        "cabecera cabecera cabecera cabecera"
+        "menu contenido contenido aside"
+        "pie pie pie pie";
+    gap: 10px;
+}
+
+.caja {
+    padding: 10px;
+    text-align: center;
+}
+
+.cabecera {
+    grid-area: cabecera;
+    background-color: lightskyblue;
+}
+
+.menu {
+    grid-area: menu;
+    background-color: lightsalmon;
+    min-height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenido {
+    grid-area: contenido;
+    background-color: lightgreen;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.aside {
+    grid-area: aside;
+    background-color: plum;
+    min-height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pie {
+    grid-area: pie;
+    background-color: lightgray;
+}
+
+/* Cuadrícula anidada */
+.articulos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.articulo {
+    padding: 10px;
+}
+
+.articulo1 { 
+    background-color: khaki; 
+}
+.articulo2 { 
+    background-color: lightcoral; 
+}

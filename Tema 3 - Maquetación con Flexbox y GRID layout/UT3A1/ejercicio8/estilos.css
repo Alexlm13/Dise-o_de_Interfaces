@@ -1,0 +1,74 @@
+.contenedor{
+    display: flex;
+    width: 700px;
+    border: 2px solid grey;
+}
+
+.caja{
+    box-sizing: border-box;
+    border: 2px solid lightgrey;
+    padding: 1pc;
+    text-align: center;
+}
+
+.caja1{
+    background-color: lightcoral
+}
+.caja2{
+    background-color: lightgreen;
+}
+.caja3{
+    background-color: lightblue;
+}
+
+/* A: bases 100/200/300 grow 0, shrink 0*/
+.config-a .caja{
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.config-a .caja1{
+    flex-basis: 100px;
+}
+
+.config-a .caja2{
+    flex-basis: 200px;
+}
+
+.config-a .caja3{
+    flex-basis: 300px;
+}
+
+/* B: bases 100/200/300 grow 1*/
+.config-b .caja{
+    flex-grow: 1;
+    flex-shrink: 0;
+}
+
+.config-b .caja1{
+    flex-basis: 100px;
+}
+
+.config-b .caja2{
+    flex-basis: 200px;
+}
+
+.config-b .caja3{
+    flex-basis: 300px;
+}
+
+/* C: B reescrito con la abreviatura flex (grow shrink basis) */
+.config-c .caja1 { 
+    flex: 1 0 100px; 
+}
+.config-c .caja2 { 
+    flex: 1 0 200px; 
+}
+.config-c .caja3 { 
+    flex: 1 0 300px; 
+}
+
+/* D: flex: 1 (equivale a 1 1 0%) */
+.config-d .caja { 
+    flex: 1; 
+}
